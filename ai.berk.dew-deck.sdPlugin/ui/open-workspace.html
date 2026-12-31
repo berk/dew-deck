@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<title>Open Workspace Settings</title>
+		<meta charset="utf-8" />
+		<script src="sdpi-components.js"></script>
+		<style>
+			#message {
+				display: block;
+				color: #f2b8a2;
+				line-height: 1.4;
+			}
+		</style>
+	</head>
+
+	<body>
+		<sdpi-item label="Workspace">
+			<sdpi-select
+				setting="workspaceId"
+				label-setting="workspaceLabel"
+				datasource="getWorkspaces"
+				placeholder="Choose a workspace"
+				loading="Loading workspaces…"
+				show-refresh
+			></sdpi-select>
+		</sdpi-item>
+		<sdpi-item id="message-row" hidden>
+			<span id="message" role="status"></span>
+		</sdpi-item>
+
+		<script>
+			const row = document.getElementById("message-row");
+			const message = document.getElementById("message");
+
+			SDPIComponents.streamDeckClient.sendToPropertyInspector.subscribe(({ payload }) => {
+				if (payload?.event !== "getWorkspaces") return;
+				message.textContent = payload.error ?? "";
+				row.hidden = !payload.error;
+			});
+
+			// "change" doesn't leave the component's shadow root.
+			document.querySelector("sdpi-select").shadowRoot.addEventListener("change", () => {
+				row.hidden = true;
+			});
+		</script>
+	</body>
+</html>

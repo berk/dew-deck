@@ -1,0 +1,281 @@
+{
+	"$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+	"Name": "DewDeck",
+	"Version": "0.1.0.0",
+	"Author": "Berk",
+	"Actions": [
+		{
+			"Name": "Open Workspace",
+			"UUID": "ai.berk.dew-deck.open-workspace",
+			"Icon": "imgs/actions/open-workspace/icon",
+			"Tooltip": "Switch to a workspace in the Dew browser.",
+			"PropertyInspectorPath": "ui/open-workspace.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/open-workspace/key",
+					"TitleAlignment": "bottom",
+					"FontSize": 11
+				}
+			]
+		},
+		{
+			"Name": "Run Command",
+			"UUID": "ai.berk.dew-deck.run-command",
+			"Icon": "imgs/actions/run-command/icon",
+			"Tooltip": "Run any command from Dew's command bar.",
+			"PropertyInspectorPath": "ui/run-command.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/run-command/key",
+					"TitleAlignment": "bottom",
+					"FontSize": 11
+				}
+			]
+		},
+		{
+			"Name": "Open Page In",
+			"UUID": "ai.berk.dew-deck.open-page-in",
+			"Icon": "imgs/actions/open-page-in/icon",
+			"Tooltip": "Open one or more addresses in a chosen Dew workspace.",
+			"PropertyInspectorPath": "ui/open-page-in.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/open-page-in/key",
+					"TitleAlignment": "bottom",
+					"FontSize": 11
+				}
+			]
+		},
+		{
+			"Name": "Go to Page",
+			"UUID": "ai.berk.dew-deck.go-to-page",
+			"Icon": "imgs/actions/go-to-page/icon",
+			"Tooltip": "Jump to a page that is already in Dew.",
+			"PropertyInspectorPath": "ui/go-to-page.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/go-to-page/key",
+					"TitleAlignment": "bottom",
+					"FontSize": 11
+				}
+			]
+		},
+		{
+			"Name": "Mute Audio",
+			"UUID": "ai.berk.dew-deck.mute-audio",
+			"Icon": "imgs/actions/mute-audio/icon",
+			"Tooltip": "Mute or unmute the pages playing audio in Dew.",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/mute-audio/key",
+					"TitleAlignment": "bottom",
+					"FontSize": 11
+				}
+			]
+		},
+		{
+			"Name": "Pin Toggle",
+			"UUID": "ai.berk.dew-deck.pin-toggle",
+			"Icon": "imgs/actions/pin-toggle/icon",
+			"Tooltip": "Pin or unpin the current page in Dew.",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/pin-toggle/key",
+					"TitleAlignment": "bottom",
+					"FontSize": 11
+				}
+			]
+		},
+		{
+			"Name": "Current Workspace",
+			"UUID": "ai.berk.dew-deck.current-workspace",
+			"Icon": "imgs/actions/current-workspace/icon",
+			"Tooltip": "Show the current Dew workspace.",
+			"PropertyInspectorPath": "ui/current-workspace.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/current-workspace/key",
+					"TitleAlignment": "bottom",
+					"FontSize": 11
+				}
+			]
+		},
+		{
+			"Name": "Workspace Command",
+			"UUID": "ai.berk.dew-deck.workspace-command",
+			"Icon": "imgs/actions/workspace-command/icon",
+			"Tooltip": "Switch between, view, or tidy Dew workspaces.",
+			"PropertyInspectorPath": "ui/preset-command.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/workspace-command/key",
+					"TitleAlignment": "bottom",
+					"FontSize": 11
+				}
+			]
+		},
+		{
+			"Name": "Navigation",
+			"UUID": "ai.berk.dew-deck.navigation-command",
+			"Icon": "imgs/actions/navigation-command/icon",
+			"Tooltip": "Go back, forward, reload, and move between pages in Dew.",
+			"PropertyInspectorPath": "ui/preset-command.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/navigation-command/key",
+					"TitleAlignment": "bottom",
+					"FontSize": 11
+				}
+			]
+		},
+		{
+			"Name": "Page Command",
+			"UUID": "ai.berk.dew-deck.page-command",
+			"Icon": "imgs/actions/page-command/icon",
+			"Tooltip": "Copy, finish, duplicate, or move the current page in Dew.",
+			"PropertyInspectorPath": "ui/preset-command.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/page-command/key",
+					"TitleAlignment": "bottom",
+					"FontSize": 11
+				}
+			]
+		},
+		{
+			"Name": "Layout",
+			"UUID": "ai.berk.dew-deck.layout-command",
+			"Icon": "imgs/actions/layout-command/icon",
+			"Tooltip": "Change Dew's layout, such as Focus Mode or the sidebar.",
+			"PropertyInspectorPath": "ui/preset-command.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/layout-command/key",
+					"TitleAlignment": "bottom",
+					"FontSize": 11
+				}
+			]
+		},
+		{
+			"Name": "Search & AI",
+			"UUID": "ai.berk.dew-deck.search-command",
+			"Icon": "imgs/actions/search-command/icon",
+			"Tooltip": "Search in Dew or ask Dew AI about the current page.",
+			"PropertyInspectorPath": "ui/preset-command.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/search-command/key",
+					"TitleAlignment": "bottom",
+					"FontSize": 11
+				}
+			]
+		},
+		{
+			"Name": "Media",
+			"UUID": "ai.berk.dew-deck.media-command",
+			"Icon": "imgs/actions/media-command/icon",
+			"Tooltip": "Control Picture in Picture and audio in Dew.",
+			"PropertyInspectorPath": "ui/preset-command.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/media-command/key",
+					"TitleAlignment": "bottom",
+					"FontSize": 11
+				}
+			]
+		},
+		{
+			"Name": "Quick Create",
+			"UUID": "ai.berk.dew-deck.create-command",
+			"Icon": "imgs/actions/create-command/icon",
+			"Tooltip": "Create a new document, event, or call in Dew.",
+			"PropertyInspectorPath": "ui/preset-command.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/create-command/key",
+					"TitleAlignment": "bottom",
+					"FontSize": 11
+				}
+			]
+		},
+		{
+			"Name": "Developer Tools",
+			"UUID": "ai.berk.dew-deck.developer-command",
+			"Icon": "imgs/actions/developer-command/icon",
+			"Tooltip": "Open Dew's developer tools.",
+			"PropertyInspectorPath": "ui/preset-command.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/developer-command/key",
+					"TitleAlignment": "bottom",
+					"FontSize": 11
+				}
+			]
+		}
+	],
+	"Category": "DewDeck",
+	"CategoryIcon": "imgs/plugin/category-icon",
+	"CodePath": "bin/plugin.js",
+	"Description": "Control the Dew browser from your Stream Deck.",
+	"Icon": "imgs/plugin/marketplace",
+	"SDKVersion": 3,
+	"Software": {
+		"MinimumVersion": "7.1"
+	},
+	"OS": [
+		{
+			"Platform": "mac",
+			"MinimumVersion": "15"
+		}
+	],
+	"Nodejs": {
+		"Version": "24",
+		"Debug": "enabled"
+	},
+	"UUID": "ai.berk.dew-deck"
+}

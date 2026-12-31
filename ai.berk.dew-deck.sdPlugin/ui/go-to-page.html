@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<title>Go to Page Settings</title>
+		<meta charset="utf-8" />
+		<link rel="stylesheet" href="dewdeck.css" />
+		<script src="sdpi-components.js"></script>
+	</head>
+
+	<body>
+		<sdpi-item label="Page">
+			<div class="picker" data-source="getPages" data-setting="pageId" data-label-setting="pageTitle" data-placeholder="Choose a page" data-search="Search pages"></div>
+		</sdpi-item>
+		<sdpi-item id="message-row" hidden>
+			<span class="message" role="status"></span>
+		</sdpi-item>
+
+		<script src="dewdeck.js"></script>
+	</body>
+</html>

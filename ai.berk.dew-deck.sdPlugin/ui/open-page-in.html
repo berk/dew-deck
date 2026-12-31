@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<title>Open Page In Settings</title>
+		<meta charset="utf-8" />
+		<link rel="stylesheet" href="dewdeck.css" />
+		<script src="sdpi-components.js"></script>
+	</head>
+
+	<body>
+		<sdpi-item label="Address">
+			<sdpi-textarea setting="addresses" rows="3" placeholder="example.com or a search, one per line"></sdpi-textarea>
+		</sdpi-item>
+		<sdpi-item label="Workspace">
+			<div class="picker" data-source="getWorkspaces" data-setting="workspaceId" data-label-setting="workspaceLabel" data-default="current"></div>
+		</sdpi-item>
+		<sdpi-item label="Options">
+			<sdpi-checkbox setting="reuse" default="true" label="Reuse the page if it's already open"></sdpi-checkbox>
+		</sdpi-item>
+		<sdpi-item id="message-row" hidden>
+			<span class="message" role="status"></span>
+		</sdpi-item>
+
+		<script src="dewdeck.js"></script>
+	</body>
+</html>
